@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevApisetuGovAiimsmangalagiri",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-apisetu-gov-aiimsmangalagiri"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-apisetu-gov-aiimsmangalagiri?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
